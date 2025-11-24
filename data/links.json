@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Instagram",
+        "url": "https://instagram.com",
+        "content": "instagram social media photos reels stories"
+    },
+    {
+        "name": "Facebook",
+        "url": "https://facebook.com",
+        "content": "facebook connect friends social network"
+    },
+    {
+        "name": "YouTube",
+        "url": "https://youtube.com",
+        "content": "youtube video sharing streaming platform"
+    },
+    {
+        "name": "ChatGPT",
+        "url": "https://chat.openai.com",
+        "content": "chatgpt ai assistant chatbot openai"
+    }
+]
+

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TUDUNG - Cyber Search Engine</title>
+
+    <!-- FIXED STATIC PATH -->
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+
+<body>
+
+    <!-- CYBER BACKGROUND -->
+    <div class="cyber-grid"></div>
+
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+
+        <h1 class="title">
+            <span class="glitch" data-text="TUDUNG">TUDUNG</span>
+        </h1>
+
+        <div class="search-box">
+            <input 
+                type="text" 
+                id="searchInput" 
+                placeholder="Search the cyber world..." 
+                oninput="tudungAutocomplete()"
+            />
+            <button class="voice-btn" onclick="voiceSearch()">🎤</button>
+        </div>
+
+        <div id="suggestions" class="suggestions"></div>
+
+        <button class="search-btn" onclick="performSearch()">SEARCH</button>
+
+        <div class="trending-section">
+            <h3>🔥 Trending</h3>
+            <ul id="trendingList"></ul>
+        </div>
+
+        <div id="results" class="results"></div>
+
+    </div>
+
+    <!-- FIXED STATIC PATH -->
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
+
